@@ -1,5 +1,7 @@
 # OpenCode Usage — KDE Plasma 6 widget
 
+![OpenCode Usage Widget Preview](https://raw.githubusercontent.com/Davedes83/opencode-usage-widget/main/preview.png)
+
 A small Plasma 6 applet that shows your **OpenCode** agent usage on the panel:
 
 - Compact view: total tokens for the selected period (plus cost when non-zero)
