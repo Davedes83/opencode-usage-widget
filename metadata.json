@@ -1,0 +1,19 @@
+{
+  "KPlugin": {
+    "Id": "com.davedes.opencodeusage",
+    "Name": "OpenCode Usage",
+    "Description": "Tracks OpenCode agent token usage and cost by period",
+    "Icon": "speedometer",
+    "Version": "1.0.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "davedes"
+      }
+    ],
+    "Category": "System Information",
+    "EnabledByDefault": true
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
